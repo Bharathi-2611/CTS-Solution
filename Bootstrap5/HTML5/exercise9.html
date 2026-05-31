@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercise 9</title>
+
+<script>
+
+function findLocation(){
+
+if(navigator.geolocation){
+
+navigator.geolocation.getCurrentPosition(
+
+function(position){
+
+document.getElementById("result").innerHTML =
+"Latitude : " +
+position.coords.latitude +
+"<br>Longitude : " +
+position.coords.longitude;
+
+},
+
+function(error){
+
+document.getElementById("result").innerHTML =
+"Location access denied.";
+
+},
+
+{
+enableHighAccuracy:true,
+timeout:5000
+}
+
+);
+
+}
+
+}
+
+</script>
+
+</head>
+<body>
+
+<h2>Find Nearby Events</h2>
+
+<button onclick="findLocation()">
+Find Nearby Events
+</button>
+
+<p id="result"></p>
+
+</body>
+</html>

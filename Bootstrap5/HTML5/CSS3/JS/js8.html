@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input
+type="text"
+id="search"
+placeholder="Search">
+
+<br><br>
+
+<select onchange="filterEvent()">
+<option>Music</option>
+<option>Sports</option>
+</select>
+
+<br><br>
+
+<button onclick="register()">
+Register
+</button>
+
+<script>
+
+function register(){
+alert("Registered");
+}
+
+function filterEvent(){
+console.log("Category Changed");
+}
+
+document
+.getElementById("search")
+.addEventListener(
+"keydown",
+function(){
+console.log("Typing...");
+}
+);
+
+</script>
+
+</body>
+</html>

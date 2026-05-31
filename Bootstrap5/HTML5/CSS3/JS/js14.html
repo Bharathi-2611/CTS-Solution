@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+<button id="registerBtn">
+Register
+</button>
+
+<div id="card">
+Community Event Card
+</div>
+
+<p>
+Framework Benefit:
+React and Vue help build reusable
+components and large applications.
+</p>
+
+<script>
+
+$("#registerBtn").click(function(){
+
+$("#card").fadeOut(1000);
+
+setTimeout(function(){
+
+$("#card").fadeIn(1000);
+
+},1000);
+
+});
+
+</script>
+
+</body>
+</html>

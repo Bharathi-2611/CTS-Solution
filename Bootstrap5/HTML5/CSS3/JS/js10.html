@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+
+const eventData = {
+
+name:"Music Festival",
+date:"20 June"
+
+};
+
+const {
+name,
+date
+} = eventData;
+
+console.log(name);
+console.log(date);
+
+function greet(
+user="Guest"
+){
+console.log(
+"Welcome " + user
+);
+}
+
+greet();
+
+let events =
+["Music","Food"];
+
+let copied =
+[...events];
+
+console.log(copied);
+
+</script>
+
+</body>
+</html>

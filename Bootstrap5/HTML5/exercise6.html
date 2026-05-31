@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercise 6</title>
+
+<script>
+
+function validatePhone(){
+    alert("Phone Number Validated");
+}
+
+function showFee(){
+    let fee =
+    document.getElementById("eventType").value;
+
+    document.getElementById("fee").innerHTML =
+    "Selected Fee : ₹" + fee;
+}
+
+function submitForm(){
+    alert("Feedback Submitted");
+}
+
+function enlarge(img){
+    img.style.width="300px";
+}
+
+function countChars(){
+    document.getElementById("count").innerHTML =
+    document.getElementById("feedback").value.length;
+}
+
+</script>
+
+</head>
+<body>
+
+Phone:
+<input type="text" onblur="validatePhone()">
+
+<br><br>
+
+Event:
+
+<select id="eventType"
+onchange="showFee()">
+
+<option value="100">Music</option>
+<option value="200">Sports</option>
+<option value="300">Food</option>
+
+</select>
+
+<p id="fee"></p>
+
+<button onclick="submitForm()">
+Submit
+</button>
+
+<br><br>
+
+<img
+src="https://via.placeholder.com/150"
+ondblclick="enlarge(this)">
+
+<br><br>
+
+<textarea
+id="feedback"
+onkeyup="countChars()">
+</textarea>
+
+<p>
+Characters :
+<span id="count">0</span>
+</p>
+
+</body>
+</html>

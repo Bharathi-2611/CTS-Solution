@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Exercise 3</title>
+</head>
+<body>
+
+<h2>Conditionals and Loops</h2>
+
+<script>
+
+const events = [
+
+{name:"Music Fest", seats:10},
+{name:"Food Fair", seats:0},
+{name:"Sports Day", seats:20}
+
+];
+
+events.forEach(function(event){
+
+if(event.seats > 0){
+console.log(event.name + " Available");
+}
+else{
+console.log(event.name + " Full");
+}
+
+});
+
+try{
+
+let seats = 0;
+
+if(seats <= 0){
+throw "No seats available";
+}
+
+}
+catch(error){
+
+console.log(error);
+
+}
+
+</script>
+
+</body>
+</html>

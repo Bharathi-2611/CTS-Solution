@@ -1,0 +1,49 @@
+/* Header styles */
+
+.content{
+    color: green;
+    font-size: 18px;
+}
+
+/* Style for main CTA button */
+
+.cta-button{
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+/* Universal Selector */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selector */
+
+h2{
+    color: darkblue;
+}
+
+/* ID Selector */
+
+#mainHeader{
+    background-color: lightblue;
+    padding: 10px;
+}
+
+/* Class Selector */
+
+.eventCard{
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Group Selector */
+
+h3, p{
+    font-family: Arial;
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercise 5</title>
+
+<style>
+form{
+    width:400px;
+    border:1px solid gray;
+    padding:20px;
+}
+</style>
+
+<script>
+function showMessage(){
+    document.getElementById("result").value =
+    "Registration Submitted Successfully";
+}
+</script>
+
+</head>
+<body>
+
+<h2>Event Registration Form</h2>
+
+<form onsubmit="showMessage();return false;">
+
+Name:
+<input type="text"
+placeholder="Enter Name"
+required
+autofocus>
+
+<br><br>
+
+Email:
+<input type="email"
+placeholder="Enter Email"
+required>
+
+<br><br>
+
+Date:
+<input type="date"
+required>
+
+<br><br>
+
+Event Type:
+<select>
+<option>Music</option>
+<option>Sports</option>
+<option>Food</option>
+</select>
+
+<br><br>
+
+Message:
+<textarea
+placeholder="Enter Message">
+</textarea>
+
+<br><br>
+
+<button type="submit">
+Register
+</button>
+
+<br><br>
+
+<output id="result"></output>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Exercise 4</title>
+</head>
+<body>
+
+<h2>Functions and Closures</h2>
+
+<script>
+
+function addEvent(name){
+console.log("Added Event:", name);
+}
+
+function registerUser(user){
+console.log(user + " Registered");
+}
+
+function filterEventsByCategory(category){
+console.log("Category:", category);
+}
+
+function registrationTracker(){
+
+let count = 0;
+
+return function(){
+
+count++;
+console.log("Registrations:", count);
+
+};
+
+}
+
+let track = registrationTracker();
+
+track();
+track();
+
+addEvent("Music Fest");
+registerUser("Muthu");
+filterEventsByCategory("Music");
+
+</script>
+
+</body>
+</html>

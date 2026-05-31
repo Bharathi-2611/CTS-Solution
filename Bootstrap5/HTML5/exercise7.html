@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercise 7</title>
+
+<script>
+
+function readyMessage(){
+    document.getElementById("msg").innerHTML =
+    "Video ready to play";
+}
+
+window.onbeforeunload = function(){
+    return "You have unsaved changes.";
+}
+
+</script>
+
+</head>
+<body>
+
+<h2>Community Event Promo Video</h2>
+
+<video width="400"
+controls
+oncanplay="readyMessage()">
+
+<source
+src="https://www.w3schools.com/html/mov_bbb.mp4"
+type="video/mp4">
+
+</video>
+
+<p id="msg"></p>
+
+</body>
+</html>
